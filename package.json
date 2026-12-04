@@ -1,6 +1,6 @@
 {
   "name": "sa-sdk-miniprogram",
-  "version": "1.22.8",
+  "version": "1.23.0",
   "description": "sensorsdata miniprogram sdk",
   "main": "dist/wechat/sensorsdata.cjs.js",
   "scripts": {
